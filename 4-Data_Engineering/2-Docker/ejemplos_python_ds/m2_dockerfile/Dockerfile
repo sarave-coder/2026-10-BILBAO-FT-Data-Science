@@ -17,3 +17,5 @@ COPY datos/ ./datos/
 
 # Ejecutamos el script de análisis
 CMD ["python", "analisis_titanic.py"]
+
+# Instrucciones para crear el contenedor

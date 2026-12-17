@@ -10,7 +10,7 @@ from sklearn.metrics import mean_absolute_percentage_error, mean_squared_error
 from sklearn.model_selection import train_test_split
 
 
-# ejecuta en la ruta en la que estás el archivo
+# ejecuta en la ruta en la que está el archivo
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 app = flask.Flask(__name__)
